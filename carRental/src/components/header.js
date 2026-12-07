@@ -145,7 +145,7 @@ export default function Header() {
             {navLinks.map((link) => (
               <li key={link.name}>
                 <a
-                  href={link.href}
+                  href={link.to}
                   onClick={closeMenu}
                   tabIndex={isMenuOpen ? 0 : -1}
                   className={`block rounded-lg px-4 py-3 font-medium transition hover:bg-gray-100 hover:text-blue-600 ${
