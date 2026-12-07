@@ -11,7 +11,7 @@ import {
   FaArrowRight,
 } from "react-icons/fa";
 
-const API_URL = "http://127.0.0.1:8000/api/cars/";
+const API_URL = "https://carrental-project-production.up.railway.app/api/cars/";
 
 export default function CarDetails() {
   const { id } = useParams();

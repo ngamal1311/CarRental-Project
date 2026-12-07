@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { FaCarSide, FaCog, FaGasPump, FaSnowflake } from "react-icons/fa";
 
-const BASE_URL = "http://127.0.0.1:8000";
+const BASE_URL = "https://carrental-project-production.up.railway.app";
 
 export default function Vehicles() {
     const [activeCategory, setActiveCategory] = useState(""); // "" = All vehicles
