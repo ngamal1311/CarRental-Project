@@ -4,10 +4,6 @@ import Imgs from '../resources/Imgs.png'
 import {
     FaCheck,
     FaQuoteLeft,
-    FaCarSide,
-    FaUsers,
-    FaCalendarCheck,
-    FaStar,
     FaArrowRight,
     FaPhoneAlt,
     } from "react-icons/fa";

@@ -1,6 +1,5 @@
-import car from '../../resources/car.png'
 import { FaArrowRight, FaCog, FaGasPump, FaSnowflake } from "react-icons/fa";
-import { useState, useEffect, use } from 'react';
+import { useState, useEffect} from 'react';
 
     export default function FeaturedVehicles() {
         const [cars, setCars] = useState([])
